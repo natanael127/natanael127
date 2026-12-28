@@ -1,0 +1,390 @@
+% Translation of en.tex, the master version. Keep both in sync.
+\documentclass{cv}
+\hypersetup{
+  pdftitle={Natanael de Souza Figueiredo - Currículo},
+  pdfauthor={Natanael de Souza Figueiredo},
+  pdflang={pt-BR}
+}
+
+\begin{document}
+
+\vspace*{-3\baselineskip} % raises the name by one line, as the \enlargethispage below does at the bottom
+\name{Natanael de Souza Figueiredo}
+\begin{columns}
+\begin{fields}
+  \field{Nascimento}{1992}
+  \field{Residência}{Minas Gerais / Brasil}
+\end{fields}
+
+\nextcolumn
+
+\begin{fields}
+  \field{E-mail}{\link{mailto:natanael.souza.figueiredo@gmail.com}{natanael.souza.figueiredo@gmail.com}}
+  \field{LinkedIn}{\link{https://www.linkedin.com/in/natanael-figueiredo}{natanael-figueiredo}}
+  \field{GitHub}{\link{https://github.com/natanael127}{natanael127}}
+\end{fields}
+\end{columns}
+
+\section{Resumo}
+
+\begin{prose}
+Desenvolvedor de software embarcado desde 2015, com graduação e mestrado em Engenharia Elétrica. Experiência em firmware para o setor elétrico, automação industrial, internet das coisas e equipamentos biomédicos, com as linguagens C, C++ e Python; microcontroladores STM32, ESP32 e PIC; e sistemas operacionais de tempo real FreeRTOS e Zephyr. Atuação do projeto de circuitos à integração de dispositivos, com experiência em processamento digital de sinais, liderança técnica e ensino.
+\end{prose}
+
+\section{Competências técnicas}
+
+\begin{columns}
+\begin{itemize}
+  \item Linguagens
+    \begin{itemize}
+      \item C, C++, Python, C\#, Assembly
+    \end{itemize}
+  \item Microcontroladores
+    \begin{itemize}
+      \item STM32, ESP32, Nordic nRF, PIC, MSP430, AVR
+    \end{itemize}
+  \item RTOS
+    \begin{itemize}
+      \item FreeRTOS, Zephyr
+    \end{itemize}
+\end{itemize}
+
+\nextcolumn
+
+\begin{itemize}
+  \item Protocolos
+    \begin{itemize}
+      \item Modbus RTU/TCP, DNP3, MQTT, TCP/IP, HTTP
+      \item I²C, SPI, USB, Bluetooth, Wi-Fi
+    \end{itemize}
+  \item Ferramentas
+    \begin{itemize}
+      \item Git, Linux, EAGLE, Octave/MATLAB/Simulink
+      \item Excel/Calc (macros)
+    \end{itemize}
+  \item Práticas
+    \begin{itemize}
+      \item TDD, UML, arquitetura de software, criptografia
+    \end{itemize}
+\end{itemize}
+\end{columns}
+
+\section{Experiência profissional}
+
+\enlargethispage{\baselineskip} % keeps the first two organizations on this page
+\begin{columns}
+\organization{Master Dev Soluções Tecnológicas}{}
+\position{Desenvolvedor sênior}{12/2021 – atualmente}
+\begin{itemize}
+  \item Setor elétrico
+    \begin{itemize}
+      \item Firmware com FreeRTOS em STM32 para monitoramento de ativos
+      \item Processamento de sinais: DFT, frequência, harmônicos, fase e potência
+      \item Servidor web
+      \item Bibliotecas Modbus e DNP3
+    \end{itemize}
+  \item Internet das coisas e instrumentação
+    \begin{itemize}
+      \item Dispositivo Wi-Fi a bateria com ESP32, MQTT, TLS e Modbus
+      \item Gateway: bootloader, MQTT e memória flash
+      \item Medidor de temperatura: calibração e filtros digitais, com software de calibração em Python
+      \item Comunicação Bluetooth
+      \item Comunicação criptografada proprietária
+    \end{itemize}
+  \item Sistemas modulares com Zephyr RTOS
+    \begin{itemize}
+      \item Rede serial assíncrona
+      \item Rede Ethernet
+      \item Comunicação USB
+      \item Atualização assinada pela web (MCUboot)
+      \item Controle de acesso
+      \item Compressão de dados proprietária
+    \end{itemize}
+  \item Práticas
+    \begin{itemize}
+      \item Bibliotecas compartilhadas
+      \item Revisão de código
+      \item Compilação em contêiner
+      \item Ferramenta de atualização de firmware em C++17 para Linux e Windows
+      \item Integração de assistente de IA ao desenvolvimento
+    \end{itemize}
+\end{itemize}
+
+\nextcolumn
+
+\organization{Treetech Tecnologia}{http://treetech.com.br/}
+\position{Desenvolvedor de firmware sênior}{03/2020 – 11/2021}
+\heading{Assuntos}
+\begin{itemize}
+  \item Análise preditiva
+  \item Processamento digital de sinais
+  \item Monitoramento online
+  \item Liderança técnica
+  \item Planejamento de tarefas
+\end{itemize}
+\heading{Atividades}
+\begin{itemize}
+  \item Software embarcado
+    \begin{itemize}
+      \item Microcontroladores: PIC e STM
+      \item Firmware para monitoramento de buchas de transformadores
+      \item Bootloaders com atualização remota, inclusive do próprio bootloader e de outras placas
+      \item Otimização de memória de programa para comportar o DNP3
+      \item Protocolos de comunicação
+        \begin{itemize}
+          \item Modbus
+          \item DNP3
+          \item Proprietários
+        \end{itemize}
+    \end{itemize}
+  \item Software de computador
+    \begin{itemize}
+      \item Interface computador-dispositivo
+      \item Desenvolvimento orientado a testes
+    \end{itemize}
+  \item Ferramentas de automação
+    \begin{itemize}
+      \item Análise estática, compilação automatizada e integração contínua
+      \item Ferramentas em Python para diagnóstico Modbus e changelogs a partir da API do Jira
+      \item Integrações de APIs REST
+    \end{itemize}
+\end{itemize}
+
+\nextcolumn
+
+\organization{Centro Universitário UNIFAAT}{https://www.unifaat.com.br/}
+\position{Professor universitário}{02/2021 – 10/2021}
+\begin{itemize}
+  \item Geração, transmissão e distribuição de energia elétrica
+  \item Tópicos especiais em engenharia elétrica
+\end{itemize}
+
+\organization{Inatel Competence Center}{https://inatel.br/icc/}
+\position{Especialista em sistemas pleno}{10/2019 – 03/2020}
+\heading{Assuntos}
+\begin{itemize}
+  \item Internet das coisas
+  \item Liderança técnica
+    \begin{itemize}
+      \item Gestão de equipe
+      \item Arquitetura de software
+    \end{itemize}
+\end{itemize}
+\heading{Atividades}
+\begin{itemize}
+  \item Software embarcado
+    \begin{itemize}
+      \item Microcontroladores ESP
+      \item Protocolos de comunicação
+        \begin{itemize}
+          \item TCP/IP
+          \item HTTP
+          \item Modbus TCP e RTU
+        \end{itemize}
+      \item Interfaces web embarcadas (HTML, JavaScript)
+      \item Controladores Wi-Fi e Bluetooth
+    \end{itemize}
+\end{itemize}
+
+\position{Professor}{03/2019 – 03/2020}
+\begin{itemize}
+  \item VBA para Excel (programa Fábrica de Talentos)
+  \item Microcontroladores para alunos de pós-graduação
+\end{itemize}
+
+\position{Especialista em sistemas júnior}{12/2018 – 10/2019}
+\begin{itemize}
+  \item Microcontroladores ARM (Atmel)
+  \item RTOS
+  \item Memória flash
+  \item Versionamento Git
+\end{itemize}
+
+\nextcolumn
+
+\organization{Autônomo}{}
+\position{Especialista em sistemas embarcados}{10/2017 – 02/2020}
+\heading{Assuntos}
+\begin{itemize}
+  \item Automação industrial
+  \item Automação residencial
+  \item Internet das coisas
+\end{itemize}
+\heading{Atividades}
+\begin{itemize}
+  \item Módulo industrial de entradas e saídas com PIC
+    \begin{itemize}
+      \item Modbus RTU por RS-485 e Modbus ASCII por USB
+      \item Comunicação I\textsuperscript{2}C
+      \item Software de configuração
+    \end{itemize}
+  \item Controle Wi-Fi com ESP
+    \begin{itemize}
+      \item Integração do Modbus TCP à aplicação
+      \item Acionamento sincronizado com a rede elétrica
+    \end{itemize}
+  \item Gateway de internet das coisas para ar-condicionado
+    \begin{itemize}
+      \item Modbus e MQTT
+    \end{itemize}
+  \item Controles por radiofrequência com STM
+    \begin{itemize}
+      \item Serialização de protocolo
+    \end{itemize}
+\end{itemize}
+
+\organization{Ativa Soluções}{https://www.ativasolucoes.com.br/}
+\position{Analista de hardware e firmware}{08/2018 – 11/2018}
+\heading{Assuntos}
+\begin{itemize}
+  \item Telemetria
+\end{itemize}
+\heading{Atividades}
+\begin{itemize}
+  \item Software embarcado
+    \begin{itemize}
+      \item Comunicação serial
+      \item Modems 3G
+      \item Receptores GPS
+      \item Protocolo MQTT
+    \end{itemize}
+  \item Hardware
+    \begin{itemize}
+      \item Projeto de circuitos
+    \end{itemize}
+\end{itemize}
+
+\organization{Neurotec P\&D em biomedicina}{http://www.neurotec.com.br/}
+\position{Auxiliar de projeto}{05/2015 – 02/2016}
+\heading{Assuntos}
+\begin{itemize}
+  \item Engenharia biomédica
+\end{itemize}
+\heading{Atividades}
+\begin{itemize}
+  \item Microcontroladores MSP430
+  \item Hardware
+    \begin{itemize}
+      \item Aquisição de sinais
+      \item Especificação de componentes
+      \item Projeto de circuitos
+      \item Conformidade com normas médicas
+    \end{itemize}
+\end{itemize}
+
+\organization{QMAP (antigo CERIn)}{https://qmap.unifei.edu.br/}
+\position{Estagiário}{02/2015 – 06/2015}
+\begin{itemize}
+  \item Programas em MATLAB para análise de sistemas elétricos
+  \item Treinamento de alunos de iniciação científica
+\end{itemize}
+\end{columns}
+
+\section{Formação acadêmica}
+
+\organization{Universidade Federal de Itajubá (UNIFEI)}{https://unifei.edu.br/}
+\begin{columns}
+\position{Mestrado em Engenharia Elétrica}{08/2016 – 08/2018}
+Dissertação: \link{https://repositorio.unifei.edu.br/xmlui/handle/123456789/1562}{Aplicação de Filtros de Savitzky-Golay no Processamento de Sinais de Eletrocardiografia}
+
+\heading{Assuntos}
+\begin{itemize}
+  \item Processamento digital de sinais
+  \item Engenharia biomédica
+  \item Carregadores de veículos elétricos
+\end{itemize}
+\heading{Atividades}
+\begin{itemize}
+  \item Projeto de placa de circuito impresso
+  \item Programação de microcontroladores
+  \item Pesquisa científica
+\end{itemize}
+
+\nextcolumn
+
+\position{Bacharelado em Engenharia Elétrica}{02/2011 – 08/2016}
+Primeiro lugar entre os graduados de Engenharia Elétrica de 2016
+
+\heading{Formação}
+\begin{itemize}
+  \item Fundamentos de sistemas de potência (4169h)
+  \item Complemento em eletrônica (912h)
+\end{itemize}
+\heading{Destaques}
+\begin{itemize}
+  \item Ampla formação em software embarcado
+    \begin{itemize}
+      \item Arquitetura de microcontroladores
+      \item Aprendizado baseado em projeto
+      \item Sistemas operacionais embarcados
+    \end{itemize}
+  \item Outras atividades
+    \begin{itemize}
+      \item Pesquisa científica
+      \item Monitoria de Eletrotécnica com MATLAB
+    \end{itemize}
+\end{itemize}
+\end{columns}
+
+\section{Publicações e pedido de patente}
+
+\begin{columns}
+\begin{itemize}
+  \item \link{https://embarcados.com.br/ambiente-de-integracao-continua-com-makefile-e-git/}{Ambiente de integração contínua com Makefile e Git}. Embarcados, 2020
+  \item \link{https://doi.org/10.20906/cps/cba2018-0136}{Diferenciação simétrica de Savitzky-Golay aplicada em sinais de eletrocardiografia para determinação da frequência cardíaca}. Congresso Brasileiro de Automática, 2018
+\end{itemize}
+
+\nextcolumn
+
+\begin{itemize}
+  \item \link{https://doi.org/10.1007/s00034-019-01045-w}{An Approach to Savitzky–Golay Differentiators}. Circuits, Systems, and Signal Processing, 2019
+  \item \link{https://patents.google.com/patent/BR102019007019A2/pt}{Dispositivo para carregamento controlado e operação de veículos elétricos como unidades armazenadoras de energias despacháveis}. Pedido de patente depositado em 2019 (BR 10 2019 007019 6), coinventor
+\end{itemize}
+\end{columns}
+
+\section{Certificações}
+
+\begin{columns}
+\begin{itemize}
+  \item Linux Debugging (Embedded Labworks, 2025)
+  \item Linux Device Drivers (Embedded Labworks, 2025)
+  \item FreeRTOS (Embedded Labworks, 2025)
+  \item Yocto Project (Embedded Labworks, 2025)
+\end{itemize}
+
+\nextcolumn
+
+\begin{itemize}
+  \item Como escolher o melhor microcontrolador para seu projeto (Embarcados, 2021)
+  \item Linux Embarcado (Embedded Labworks, 2020)
+  \item Arquitetura de Redes (Udemy, 2019)
+  \item MSP430: linguagem Assembly (Tech Training, 2015)
+\end{itemize}
+\end{columns}
+
+\section{Idiomas}
+
+\begin{columns}
+\subsection{Inglês avançado}
+\begin{itemize}
+  \item Entende bem
+  \item Fala bem
+  \item Lê muito bem
+  \item Escreve bem
+\end{itemize}
+(TOEFL ITP 2016: 550/667, CEFR B2)
+
+\nextcolumn
+
+\subsection{Espanhol intermediário}
+\begin{itemize}
+  \item Entende bem
+  \item Fala razoavelmente bem
+  \item Lê bem
+  \item Escreve textos simples
+\end{itemize}
+
+\subsection{Português nativo}
+\end{columns}
+
+\end{document}
